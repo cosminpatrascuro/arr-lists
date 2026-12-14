@@ -8,7 +8,7 @@ recitesc singure la intervalul de sincronizare al listelor (implicit câteva ore
 
 Settings → Import Lists → **+** → **Custom List**
 
-- **List URL:** `https://raw.githubusercontent.com/<USER>/arr-lists/main/movies/watchlist.json`
+- **List URL:** `https://raw.githubusercontent.com/cosminpatrascuro/arr-lists/main/movies/watchlist.json`
 - Bifează *Enable* și *Enable Automatic Add*, alege Quality Profile și Root Folder
 - *Monitor*: „Movie Only”, *Search on Add*: după preferință
 
@@ -16,7 +16,7 @@ Settings → Import Lists → **+** → **Custom List**
 
 Settings → Import Lists → **+** → **Custom List**
 
-- **List URL:** `https://raw.githubusercontent.com/<USER>/arr-lists/main/tv/watchlist.json`
+- **List URL:** `https://raw.githubusercontent.com/cosminpatrascuro/arr-lists/main/tv/watchlist.json`
 - Alege Quality Profile, Root Folder, *Monitor* (ex. „All Episodes” sau „Future Episodes”)
 
 Pentru fiecare fișier nou (ex. `movies/craciun.json`) adaugi încă o listă cu URL-ul lui —
