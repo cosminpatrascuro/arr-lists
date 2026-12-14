@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "title": "About Time",
+    "year": 2013,
+    "id": 122906,
+    "imdb_id": "tt2194499"
+  },
+  {
+    "title": "Crazy, Stupid, Love",
+    "year": 2011,
+    "id": 50646,
+    "imdb_id": "tt1570728"
+  },
+  {
+    "title": "Die Hard",
+    "year": 1988,
+    "id": 562,
+    "imdb_id": "tt0095016"
+  },
+  {
+    "title": "Elf",
+    "year": 2003,
+    "id": 10719,
+    "imdb_id": "tt0319343"
+  },
+  {
+    "title": "Game Night",
+    "year": 2018,
+    "id": 445571,
+    "imdb_id": "tt2704998"
+  },
+  {
+    "title": "Glass Onion",
+    "year": 2022,
+    "id": 661374,
+    "imdb_id": "tt11564570"
+  },
+  {
+    "title": "Kiss Kiss Bang Bang",
+    "year": 2005,
+    "id": 5236,
+    "imdb_id": "tt0373469"
+  },
+  {
+    "title": "Klaus",
+    "year": 2019,
+    "id": 508965,
+    "imdb_id": "tt4729430"
+  },
+  {
+    "title": "Knives Out",
+    "year": 2019,
+    "id": 546554,
+    "imdb_id": "tt8946378"
+  },
+  {
+    "title": "Love Actually",
+    "year": 2003,
+    "id": 508,
+    "imdb_id": "tt0314331"
+  },
+  {
+    "title": "Palm Springs",
+    "year": 2020,
+    "id": 587792,
+    "imdb_id": "tt9484998"
+  },
+  {
+    "title": "The Holiday",
+    "year": 2006,
+    "id": 1581,
+    "imdb_id": "tt0457939"
+  },
+  {
+    "title": "The Nice Guys",
+    "year": 2016,
+    "id": 290250,
+    "imdb_id": "tt3799694"
+  },
+  {
+    "title": "Violent Night",
+    "year": 2022,
+    "id": 899112,
+    "imdb_id": "tt12003946"
+  }
+]
